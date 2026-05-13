@@ -1,10 +1,10 @@
-# 📄 Sistema de Gestão de Currículos
+#  Sistema de Gestão de Currículos
 
 Projeto desenvolvido utilizando Next.js com foco em experiência do usuário, componentização e responsividade.
 
 ---
 
-# 🚀 Tecnologias Utilizadas
+#  Tecnologias Utilizadas...
 
 - Next.js
 - React
@@ -19,7 +19,7 @@ Projeto desenvolvido utilizando Next.js com foco em experiência do usuário, co
 
 ---
 
-# 📁 Estrutura do Projeto
+#  Estrutura do Projeto...
 
 ```bash
 TRABALHO2BIA/
@@ -50,7 +50,7 @@ TRABALHO2BIA/
 
 ---
 
-# 🎯 Objetivo do Projeto
+#  Objetivo do Projeto...
 
 O sistema tem como objetivo realizar o gerenciamento de currículos de forma moderna e intuitiva, permitindo:
 
@@ -62,14 +62,14 @@ O sistema tem como objetivo realizar o gerenciamento de currículos de forma mod
 
 ---
 
-# 🧩 Funcionalidades
+#  Funcionalidades...
 
-## ✅ Landing Page
+# Landing Page
 Página inicial apresentando o sistema utilizando componentes do shadcn/ui.
 
 ---
 
-## ✅ Cadastro de Currículos
+#  Cadastro de Currículos...
 
 O formulário possui:
 
@@ -85,7 +85,7 @@ O formulário possui:
 
 ---
 
-## ✅ Lista de Currículos
+#  Lista de Currículos...
 
 Exibição de currículos em formato de cards contendo:
 
@@ -99,15 +99,15 @@ Além de:
 
 ---
 
-## ✅ Detalhes do Currículo
+#  Detalhes do Currículo...
 
 Página dinâmica contendo todas as informações do candidato.
 
 ---
 
-# 🔥 Funcionalidades Técnicas
+#  Funcionalidades Técnicas...
 
-## ✔ Persistência de Dados
+#  Persistência de Dados...
 
 Os dados são armazenados utilizando:
 
@@ -116,7 +116,7 @@ Os dados são armazenados utilizando:
 
 ---
 
-## ✔ Validação de Formulários
+# Validação de Formulários...
 
 As validações foram implementadas utilizando Yup e React Hook Form:
 
@@ -126,7 +126,7 @@ As validações foram implementadas utilizando Yup e React Hook Form:
 
 ---
 
-## ✔ Máscaras de Entrada
+##  Máscaras de Entrada...
 
 Máscaras aplicadas em:
 
@@ -135,7 +135,7 @@ Máscaras aplicadas em:
 
 ---
 
-## ✔ Feedback Visual
+# Feedback Visual...
 
 O sistema utiliza Sonner para exibir notificações de:
 
@@ -145,9 +145,9 @@ O sistema utiliza Sonner para exibir notificações de:
 
 ---
 
-# 🧠 Desafios Técnicos
+# Desafios Técnicos...
 
-## 🔄 Campos Dinâmicos
+# Campos Dinâmicos...
 
 Foi utilizado `useFieldArray` do React Hook Form para:
 
@@ -158,13 +158,13 @@ Foi utilizado `useFieldArray` do React Hook Form para:
 
 ---
 
-## 🔎 Busca em Tempo Real
+# Busca em Tempo Real...
 
 A listagem é filtrada automaticamente conforme o usuário digita.
 
 ---
 
-# 🎨 Design
+#  Parte visual...
 
 O layout foi desenvolvido seguindo uma estética clean com foco em:
 
@@ -183,7 +183,7 @@ Também foram aplicados:
 
 ---
 
-# ▶️ Como Executar o Projeto
+#  Como Executar o Projeto...
 
 Clone o repositório:
 
@@ -217,6 +217,6 @@ http://localhost:3000
 
 ---
 
-# 👨‍💻 Autor
+#  Projeto...
 
 Projeto desenvolvido para a disciplina de Desenvolvimento Web utilizando Next.js e React.
